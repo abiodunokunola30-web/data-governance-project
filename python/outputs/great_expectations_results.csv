@@ -1,0 +1,7 @@
+Expectation,Success,Column
+expect_column_values_to_not_be_null,True,CustomerId
+expect_column_values_to_be_unique,True,CustomerId
+expect_column_values_to_be_between,True,CreditScore
+expect_column_values_to_be_between,True,Age
+expect_column_values_to_be_in_set,True,Geography
+expect_column_values_to_be_between,True,Balance

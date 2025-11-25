@@ -1,0 +1,16 @@
+Column Name | Business Definition | Data Type | PII?
+------------|-------------------|-----------|-----
+CustomerId  | Unique customer identifier | Integer | No
+Surname     | Customer last name | String | YES (PII)
+CreditScore | Credit rating 300-850 | Integer | Sensitive
+Geography   | Customer country | String | No
+Gender      | Customer gender | String | Potentially sensitive
+Age         | Customer age in years | Integer | No
+Tenure      | Years as customer | Integer | No
+Balance     | Account balance | Decimal | Sensitive
+NumOfProducts | Number of bank products held | Integer | No
+HasCrCard   | Has credit card (1=Yes, 0=No) | Binary | No
+IsActiveMember | Active status | Binary | No
+EstimatedSalary | Annual salary estimate | Decimal | Sensitive
+Exited      | Customer churned (1=Yes, 0=No) | Binary | No
+```
